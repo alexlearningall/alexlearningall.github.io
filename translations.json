@@ -1,0 +1,126 @@
+{
+  "LLM Algorithm Expert / 大模型算法专家": {
+    "en": "LLM Algorithm Expert",
+    "zh": "大模型算法专家"
+  },
+  "Shenzhen": {
+    "en": "Shenzhen",
+    "zh": "深圳"
+  },
+  "LLM post-training, Agent capabilities, applied model optimization": {
+    "en": "LLM post-training, Agent capabilities, applied model optimization",
+    "zh": "大模型后训练、Agent 能力、应用模型优化"
+  },
+  "AI Agent Algorithm Lead / Agent 算法负责人": {
+    "en": "AI Agent Algorithm Lead",
+    "zh": "Agent 算法负责人"
+  },
+  "Beijing": {
+    "en": "Beijing",
+    "zh": "北京"
+  },
+  "Multimodal AI applications, Agent architecture, engineering leadership": {
+    "en": "Multimodal AI applications, Agent architecture, engineering leadership",
+    "zh": "多模态 AI 应用、Agent 架构、工程团队管理"
+  },
+  "Product Data Scientist / 数据科学家": {
+    "en": "Product Data Scientist",
+    "zh": "数据科学家"
+  },
+  "Singapore": {
+    "en": "Singapore",
+    "zh": "新加坡"
+  },
+  "Data foundations, experimentation, causal inference, product decisions": {
+    "en": "Data foundations, experimentation, causal inference, product decisions",
+    "zh": "数据基建、实验分析、因果推断、产品决策"
+  },
+  "AI Security Engineer / Agent 安全工程师": {
+    "en": "AI Security Engineer",
+    "zh": "Agent 安全工程师"
+  },
+  "Singapore/Beijing": {
+    "en": "Singapore / Beijing",
+    "zh": "新加坡 / 北京"
+  },
+  "Runtime isolation, least privilege, secure tool integration": {
+    "en": "Runtime isolation, least privilege, secure tool integration",
+    "zh": "运行时隔离、最小权限、安全工具接入"
+  },
+  "Data Governance & Security Lead / 数据治理与安全合规负责人": {
+    "en": "Data Governance & Security Lead",
+    "zh": "数据治理与安全合规负责人"
+  },
+  "Data protection, technical controls, governance and assurance": {
+    "en": "Data protection, technical controls, governance and assurance",
+    "zh": "数据保护、技术控制、治理与合规保障"
+  },
+  "LLM Training Technical Lead / LLM 训练技术负责人": {
+    "en": "LLM Training Technical Lead",
+    "zh": "LLM 训练技术负责人"
+  },
+  "Pre-training, RL, training architecture": {
+    "en": "Pre-training, RL, training architecture",
+    "zh": "预训练、强化学习、训练架构"
+  },
+  "Multimodal Algorithm Expert / 多模态算法专家": {
+    "en": "Multimodal Algorithm Expert",
+    "zh": "多模态算法专家"
+  },
+  "Shanghai": {
+    "en": "Shanghai",
+    "zh": "上海"
+  },
+  "Vision-language models, alignment, evaluation": {
+    "en": "Vision-language models, alignment, evaluation",
+    "zh": "视觉语言模型、对齐、评测"
+  },
+  "Agent Algorithm Expert / Agent 算法专家": {
+    "en": "Agent Algorithm Expert",
+    "zh": "Agent 算法专家"
+  },
+  "Beijing/Hangzhou": {
+    "en": "Beijing / Hangzhou",
+    "zh": "北京 / 杭州"
+  },
+  "Tool use, planning, Agent RL": {
+    "en": "Tool use, planning, Agent RL",
+    "zh": "工具调用、规划、Agent 强化学习"
+  },
+  "World Model Researcher / 世界模型研究员": {
+    "en": "World Model Researcher",
+    "zh": "世界模型研究员"
+  },
+  "Video generation and world simulation": {
+    "en": "Video generation and world simulation",
+    "zh": "视频生成、世界模拟"
+  },
+  "Inference Architect / 推理架构专家": {
+    "en": "Inference Architect",
+    "zh": "推理架构专家"
+  },
+  "Inference optimization, model serving": {
+    "en": "Inference optimization, model serving",
+    "zh": "推理优化、模型服务"
+  },
+  "VLA Algorithm Lead / VLA 算法负责人": {
+    "en": "VLA Algorithm Lead",
+    "zh": "VLA 算法负责人"
+  },
+  "Robot learning, vision-language-action models": {
+    "en": "Robot learning, vision-language-action models",
+    "zh": "机器人学习、视觉语言动作模型"
+  },
+  "Long Video Researcher / 长视频算法研究员": {
+    "en": "Long Video Researcher",
+    "zh": "长视频算法研究员"
+  },
+  "Beijing/Shanghai": {
+    "en": "Beijing / Shanghai",
+    "zh": "北京 / 上海"
+  },
+  "Video generation and temporal consistency": {
+    "en": "Video generation and temporal consistency",
+    "zh": "视频生成、时序一致性"
+  }
+}

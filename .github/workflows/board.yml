@@ -1,0 +1,109 @@
+name: Publish and rotate AI career site
+on:
+  workflow_dispatch:
+    inputs:
+      operation:
+        description: "Choose an operation (anonymous approved information only)"
+        type: choice
+        default: refresh
+        options: [refresh, publish_new, pause, resume, close]
+      id:
+        description: "AI-001 format; blank for refresh"
+        required: false
+      title:
+        description: "Publish: approved anonymous role title"
+        required: false
+      category:
+        description: "Publish: technical direction"
+        type: choice
+        options: [LLM, VLM, "Video / World Models", Agents, "Embodied AI", "AI Infra", "Data & AI Trust"]
+        default: LLM
+      base:
+        description: "Publish: location"
+        required: false
+      focus:
+        description: "Publish: technical summary"
+        required: false
+      priority:
+        description: "Publish: 1 ordinary, 2 medium, 3 high"
+        type: choice
+        options: ['1', '2', '3']
+        default: '2'
+      pinned:
+        description: "Publish: pin in featured rotation"
+        type: boolean
+        default: false
+      expires:
+        description: "Publish: review cutoff YYYY-MM-DD"
+        required: false
+  push:
+    branches: [main]
+    paths: [jobs.json, translations.json, board.py, test_board.py, render_site.py, build_site.py, privacy_guard.py, .github/workflows/board.yml]
+  schedule:
+    # 09:17 China / Singapore time
+    - cron: '17 1 * * *'
+permissions:
+  contents: read
+concurrency:
+  group: career-pages-production
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pages: read
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+      - name: Run tests
+        run: python3 -m unittest -v
+      - name: Refresh anonymized board
+        env:
+          JOB_OPERATION: ${{ inputs.operation || 'refresh' }}
+          JOB_ID: ${{ inputs.id }}
+          JOB_TITLE: ${{ inputs.title }}
+          JOB_CATEGORY: ${{ inputs.category }}
+          JOB_BASE: ${{ inputs.base }}
+          JOB_FOCUS: ${{ inputs.focus }}
+          JOB_PRIORITY: ${{ inputs.priority }}
+          JOB_PINNED: ${{ inputs.pinned }}
+          JOB_EXPIRES: ${{ inputs.expires }}
+        run: |
+          python3 privacy_guard.py
+          python3 board.py --manage-env >/dev/null
+          python3 privacy_guard.py
+          python3 build_site.py
+      - name: Commit only public board and rotation data
+        run: |
+          git add README.md README.zh-CN.md rotation.json jobs.json
+          if git diff --cached --quiet; then echo "No changes"; else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Refresh public career site"
+            git push
+          fi
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+      - name: Upload only the two generated public HTML pages
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
