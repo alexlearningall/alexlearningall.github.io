@@ -7,7 +7,7 @@
 
 ---
 
-**Updated: 2026-12-23 (UTC+8)** · **12** listings · **4** featured
+**Updated: 2026-12-24 (UTC+8)** · **12** listings · **4** featured
 
 An anonymized list of recruiting opportunities. Current availability, seniority, scope and client details are confirmed privately. This is not an official company careers page.
 
@@ -25,9 +25,9 @@ Priority placements stay pinned; other listings rotate daily.
 | Role | Base | Technical focus |
 | :-- | :-- | :-- |
 | AI Agent Algorithm Lead | Beijing | Multimodal AI applications, Agent architecture, engineering leadership |
-| Product Data Scientist | Singapore | Data foundations, experimentation, causal inference, product decisions |
-| LLM Algorithm Expert | Shenzhen | LLM post-training, Agent capabilities, applied model optimization |
-| AI Security Engineer | Singapore / Beijing | Runtime isolation, least privilege, secure tool integration |
+| Data Governance &amp; Security Lead | Singapore | Data protection, technical controls, governance and assurance |
+| LLM Training Technical Lead | Beijing | Pre-training, RL, training architecture |
+| Multimodal Algorithm Expert | Shanghai | Vision-language models, alignment, evaluation |
 
 ## 🆕 New in the last 7 days
 
