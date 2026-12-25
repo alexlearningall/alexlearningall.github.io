@@ -142,5 +142,17 @@
     "status": "open",
     "published": "2026-12-23",
     "expires": "2027-01-22"
+  },
+  {
+    "id": "AI-014",
+    "title": "VLM Post-training Researcher / 多模态大模型后训练研究员",
+    "category": "VLM",
+    "base": "Beijing/Shanghai/Shenzhen",
+    "focus": "Vision-language model alignment, multimodal reasoning, model reliability",
+    "priority": 2,
+    "pinned": false,
+    "status": "open",
+    "published": "2026-12-25",
+    "expires": "2027-01-24"
   }
 ]
