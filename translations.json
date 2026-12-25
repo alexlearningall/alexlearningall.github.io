@@ -122,5 +122,17 @@
   "Video generation and temporal consistency": {
     "en": "Video generation and temporal consistency",
     "zh": "视频生成、时序一致性"
+  },
+  "VLM Post-training Researcher / 多模态大模型后训练研究员": {
+    "en": "VLM Post-training Researcher",
+    "zh": "多模态大模型后训练研究员"
+  },
+  "Beijing/Shanghai/Shenzhen": {
+    "en": "Beijing/Shanghai/Shenzhen",
+    "zh": "北京/上海/深圳"
+  },
+  "Vision-language model alignment, multimodal reasoning, model reliability": {
+    "en": "Vision-language model alignment, multimodal reasoning, model reliability",
+    "zh": "视觉语言模型对齐、多模态推理、模型可靠性"
   }
 }
