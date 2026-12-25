@@ -7,7 +7,7 @@
 
 ---
 
-**Updated: 2026-12-25 (UTC+8)** · **12** listings · **4** featured
+**Updated: 2026-12-25 (UTC+8)** · **13** listings · **4** featured
 
 An anonymized list of recruiting opportunities. Current availability, seniority, scope and client details are confirmed privately. This is not an official company careers page.
 
@@ -35,6 +35,7 @@ Newly added to this board in the last seven days, not necessarily newly opened r
 
 | Role | Base | Technical focus |
 | :-- | :-- | :-- |
+| VLM Post-training Researcher | Beijing/Shanghai/Shenzhen | Vision-language model alignment, multimodal reasoning, model reliability |
 | Long Video Researcher | Beijing / Shanghai | Video generation and temporal consistency |
 | VLA Algorithm Lead | Shanghai | Robot learning, vision-language-action models |
 | Inference Architect | Shenzhen | Inference optimization, model serving |
@@ -62,6 +63,7 @@ Newly added to this board in the last seven days, not necessarily newly opened r
 | Role | Base | Technical focus |
 | :-- | :-- | :-- |
 | Multimodal Algorithm Expert | Shanghai | Vision-language models, alignment, evaluation |
+| VLM Post-training Researcher | Beijing/Shanghai/Shenzhen | Vision-language model alignment, multimodal reasoning, model reliability |
 
 ### Video / World Models
 
