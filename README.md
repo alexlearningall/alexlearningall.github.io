@@ -7,7 +7,7 @@
 
 ---
 
-**Updated: 2026-12-25 (UTC+8)** · **13** listings · **4** featured
+**Updated: 2026-12-26 (UTC+8)** · **13** listings · **4** featured
 
 An anonymized list of recruiting opportunities. Current availability, seniority, scope and client details are confirmed privately. This is not an official company careers page.
 
@@ -25,9 +25,9 @@ Priority placements stay pinned; other listings rotate daily.
 | Role | Base | Technical focus |
 | :-- | :-- | :-- |
 | AI Agent Algorithm Lead | Beijing | Multimodal AI applications, Agent architecture, engineering leadership |
-| Agent Algorithm Expert | Beijing / Hangzhou | Tool use, planning, Agent RL |
-| World Model Researcher | Beijing | Video generation and world simulation |
-| Inference Architect | Shenzhen | Inference optimization, model serving |
+| VLA Algorithm Lead | Shanghai | Robot learning, vision-language-action models |
+| Long Video Researcher | Beijing / Shanghai | Video generation and temporal consistency |
+| VLM Post-training Researcher | Beijing/Shanghai/Shenzhen | Vision-language model alignment, multimodal reasoning, model reliability |
 
 ## 🆕 New in the last 7 days
 
